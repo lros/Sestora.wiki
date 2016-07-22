@@ -1,0 +1,10 @@
+AWS CodeCommit is a private Git repository.
+I'm looking for a private repository, for which it will do just fine.
+I was also looking for a Wiki as GitHub has,
+and found no evidence thereof.
+
+The documentation says it's easier to use https than ssh
+because ssh requires users to create public/private key pairs.
+That's not hard, but https requires messing around with
+AWS users, groups, and permissions.
+That must not be hard either.
