@@ -1,0 +1,2 @@
+For now anyway, most of these notes are explorations of Amazon Web Services.
+* [[AWS CodeCommit]] (July 2016)
