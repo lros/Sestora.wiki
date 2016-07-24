@@ -1,0 +1,31 @@
+Technologies that are part of the product:
+{|
+| Database || DynamoDB
+|-
+| API Framework || Loopback
+|-
+| Payment Systems Library || Braintree
+|-
+| CMS || KeystoneJS
+|-
+| Server Hosting || Amazon EC2
+|-
+| Server Core || Node.js
+|}
+The only alternative I'm aware of is Cassandra for the database, and it's built on top of DynamoDB.
+At this time I believe Cassandra is a much bigger solution than we need for MVP.
+
+Development Tools:
+{|
+| Source Code Repository || Amazon CodeCommit
+|-
+| Notes and Documentation || GitHub Wiki
+|-
+| Issues, Bug Tracking || GitHub Issues?
+|-
+| Code Reviews || unknown
+|}
+
+As far as I know, Eclipse and other IDEs don't offer much support for this sort of work.
+I believe the bulk of the work is database design and web page content -
+neither of which involves a lot of source code.
