@@ -1,4 +1,7 @@
-Technologies that are part of the product:
+== Product Technologies ==
+
+The product technology space is complicated in that some tools incorporate others.
+
 {|
 ! Tool Type !! Selected Tool !! Alternatives
 |-
@@ -8,16 +11,30 @@ Technologies that are part of the product:
 |-
 | Payment Systems Library || Braintree
 |-
+| Browser SDK || none || AngularJS
+|-
 | CMS || KeystoneJS
 |-
 | Server Hosting || Amazon EC2
 |-
-| Server Core || Node.js
+| Server Core || Node.js || Meteor (more of an end-to-end solution)
 |}
-The only alternative I'm aware of is Cassandra for the database, and it's built on top of DynamoDB.
-At this time I believe Cassandra is a much bigger solution than we need for MVP.
 
-Development Tools:
+Cassandra is built on top of DynamoDB.
+At this time I believe Cassandra is a much bigger solution than we need for MVP.
+I would go with DynamoDB for MVP and consider a migration to Cassandra later.
+
+A popular stack is MEAN: MongoDB, Express, Angular, Node.
+Substituting DynamoDB for MongoDB shouldn't be a problem.
+Keystone is built on top of Express.
+
+Loopback is known to work well with Angular.
+We don't know if Keystone works well with Angular but think that it should.
+We don't know if Loopback works well with the other tools here,
+but we think that it should.
+
+== Development Tools ==
+
 {|
 ! Tool Type !! Selected Tool !! Alternatives
 |-
