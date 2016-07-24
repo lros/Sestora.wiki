@@ -1,6 +1,8 @@
 Technologies that are part of the product:
 {|
-| Database || DynamoDB
+! Tool Type !! Selected Tool !! Alternatives
+|-
+| Database || DynamoDB || Cassandra
 |-
 | API Framework || Loopback
 |-
@@ -17,14 +19,25 @@ At this time I believe Cassandra is a much bigger solution than we need for MVP.
 
 Development Tools:
 {|
-| Source Code Repository || Amazon CodeCommit
+! Tool Type !! Selected Tool !! Alternatives
 |-
-| Notes and Documentation || GitHub Wiki
+| Source Code Repository || Amazon CodeCommit || private GitHub repo
+|-
+| Notes and Documentation || GitHub Wiki || Pay for a private hosted wiki or set up our own.
 |-
 | Issues, Bug Tracking || GitHub Issues?
 |-
-| Code Reviews || unknown
+| Code Reviews || unknown tool || do it without a tool
+|-
+| Integrated Development Environment || none
 |}
+
+I don't know if it will work to keep our source code in CodeCommit and use the GitHub Issues feature.
+The alternative would be to pay for a private repo on GitHub.
+
+I'd like to find a hosted code review tool.
+I know they exist.
+I would hazard a guess that it's public unless we pay for it.
 
 As far as I know, Eclipse and other IDEs don't offer much support for this sort of work.
 I believe the bulk of the work is database design and web page content -
