@@ -1,2 +1,5 @@
+Here's a link to my free Amazon server:
+[http://stevesfirsttest.bga5uycebf.us-west-2.elasticbeanstalk.com/ Steve's Dev Server]
+
 For now anyway, most of these notes are explorations of Amazon Web Services.
 * [[AWS CodeCommit]] (July 2016)
